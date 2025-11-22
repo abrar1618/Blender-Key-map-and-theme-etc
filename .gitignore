@@ -1,0 +1,17 @@
+# Blender files
+*.blend1
+*.blend2
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.cursor/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
